@@ -1,10 +1,29 @@
-# Bootstrap 4, Font Awesome 4, Webpack 4 Starter.
-<p align="center">
-    <a href="https://travis-ci.com/Kuzirashi/bootstrap-font-awesome-webpack-starter"><img alt="Build Status" src="https://travis-ci.com/Kuzirashi/bootstrap-font-awesome-webpack-starter.svg?branch=master"></a>
-    <a href="/package.json"><img alt="Software License" src="https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square"></a>
-    <a href="https://codechecks.io"><img src="https://raw.githubusercontent.com/codechecks/docs/master/images/badges/badge-default.svg?sanitize=true" alt="codechecks.io"></a>
-</p>
+# Bootstrap 4, Font Awesome 4, Webpack 4 Starter
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> It was built in the webpack 4 era, when wiring Bootstrap, Font Awesome, Sass and HMR together took real effort. Every part of it has since been superseded: Bootstrap 4 reached end of life in January 2023, Font Awesome 4 and `font-awesome-loader` are abandoned, and `node-sass` doesn't build on Node versions newer than 14.
+>
+> These days [Vite](https://vite.dev) does all of this with almost no config:
+>
+> ```
+> npm create vite@latest my-site -- --template vanilla
+> cd my-site
+> npm i bootstrap @popperjs/core @fortawesome/fontawesome-free sass
+> ```
+>
+> Then, in `main.js`:
+>
+> ```js
+> import 'bootstrap/scss/bootstrap.scss';
+> import 'bootstrap';
+> import '@fortawesome/fontawesome-free/css/all.css';
+> ```
+>
+> The original README is kept below for reference.
+
+---
 
 Created to make your life super easy.
 
